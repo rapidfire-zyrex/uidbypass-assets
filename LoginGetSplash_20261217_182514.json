@@ -1,0 +1,1042 @@
+{
+  "url": "https://clientbp.freefireind.in/LoginGetSplash",
+  "status_code": 200,
+  "headers": {
+    "content-encoding": "gzip",
+    "content-type": "application/octet-stream",
+    "vary": "Accept-Encoding",
+    "date": "Thu, 17 Dec 2026 12:56:29 GMT",
+    "content-length": "1224"
+  },
+  "raw_len": 2722,
+  "decoded": [
+    {
+      "field": 1,
+      "wire_type": 2,
+      "nested": [
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "en"
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 142
+            },
+            {
+              "field": 3,
+              "wire_type": 2,
+              "string": "Watch the Battle Unfold"
+            },
+            {
+              "field": 5,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1400x700_WatchTheBattleUnfoldINDAnno_en.jpg"
+            },
+            {
+              "field": 10,
+              "wire_type": 0,
+              "varint": 1742769000
+            },
+            {
+              "field": 11,
+              "wire_type": 0,
+              "varint": 4108904999
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 13,
+              "wire_type": 0,
+              "varint": 142
+            },
+            {
+              "field": 19,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 20,
+              "wire_type": 2,
+              "string": "https://www.youtube.com/@FreeFireIndiaOfficial"
+            },
+            {
+              "field": 22,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "en"
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 132
+            },
+            {
+              "field": 3,
+              "wire_type": 2,
+              "string": "Stay in the Loop"
+            },
+            {
+              "field": 5,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1400x700_StayInLoopAnnIND_en.jpg"
+            },
+            {
+              "field": 10,
+              "wire_type": 0,
+              "varint": 1742769000
+            },
+            {
+              "field": 11,
+              "wire_type": 0,
+              "varint": 4108904999
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 13,
+              "wire_type": 0,
+              "varint": 132
+            },
+            {
+              "field": 19,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 20,
+              "wire_type": 2,
+              "string": "https://www.facebook.com/freefireIND"
+            },
+            {
+              "field": 22,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "en"
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 122
+            },
+            {
+              "field": 3,
+              "wire_type": 2,
+              "string": "The Latest Updates"
+            },
+            {
+              "field": 5,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1400x700_TheLatestUpdatesINDanno_en.jpg"
+            },
+            {
+              "field": 10,
+              "wire_type": 0,
+              "varint": 1742769000
+            },
+            {
+              "field": 11,
+              "wire_type": 0,
+              "varint": 4108904999
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 13,
+              "wire_type": 0,
+              "varint": 122
+            },
+            {
+              "field": 19,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 20,
+              "wire_type": 2,
+              "string": "https://www.instagram.com/freefireindiaofficial/"
+            },
+            {
+              "field": 22,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field": 2,
+      "wire_type": 2,
+      "nested": [
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25370
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "KINGFISHER X UMP RING: DAWN PIERCER x GATORS PAPERCUT**"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 2
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797719400
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797805799
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 15
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "V2_chestId_99"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_KINGFISHERXUMPRINGDAWNPIERCERxGATORSPAPERCUTSplash1220IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25320
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "Lucky Wheel: FROSTY SNOWBALL BUNDLE** (1)"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797546600
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797632999
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 78
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "V2"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_LuckyWheelFROSTYSNOWBALLBUNDLE1Splash1218IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25310
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "(After patch) Faded Wheel: DAWN DEFIANCE FIST**"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 2
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797460200
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797546599
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 15
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "V2_chestId_29"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_AfterpatchFadedWheelDAWNDEFIANCEFISTSplash1216IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25350
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "Legendary Auction: WINTERLANDS DAWN DESTROYER BUNDLE*"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 2
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797633000
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797719399
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 11,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "https://legendaryauction.web.freefireindiamobile.com/?region=<FF_REGION>&lang=<FF_LANGUAGE>&access_token=<GARENA_TOKEN>"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_LegendaryAuctionWINTERLANDSDAWNDESTROYERBUNDLESplash1219IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25300
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "[All] FREY (Character Trial Mission)"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797460200
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797546599
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 7
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "V2_category_5_groupID_96206"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_FREYCharacterTrialMission1Splash1217IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25330
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "[All] WINTER ESCAPADE (GAMEPLAY EXCHANGE STORE MISSION)"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 2
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797546600
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797632999
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 7
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "V2_category_5_groupID_962051"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_WINTERESCAPADEGAMEPLAYEXCHANGESTOREMISSIONSplash1218IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25340
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "OB56: Kelly Show"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797633000
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797719399
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "https://youtu.be/X0Hfpc2W_Rg"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_OB56KellyShowSplash1212IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 2,
+              "string": "IND"
+            },
+            {
+              "field": 2,
+              "wire_type": 2,
+              "string": "default"
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 25360
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "string": "[All] BEFORE DAWN (Winterlands CG Redirect Banner)"
+            },
+            {
+              "field": 5,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 6,
+              "wire_type": 0,
+              "varint": 1797719400
+            },
+            {
+              "field": 7,
+              "wire_type": 0,
+              "varint": 1797805799
+            },
+            {
+              "field": 9,
+              "wire_type": 0,
+              "varint": 99
+            },
+            {
+              "field": 12,
+              "wire_type": 2,
+              "string": "https://youtu.be/PMQNInf1CQs"
+            },
+            {
+              "field": 14,
+              "wire_type": 2,
+              "string": "https://dl-tata.freefireind.in/common/Local/IND/config/1750x1070_BEFOREDAWNWinterlandsCGRedirectBannerSplash1216IND_en.jpg"
+            },
+            {
+              "field": 15,
+              "wire_type": 0,
+              "varint": 3
+            },
+            {
+              "field": 17,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 34,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field": 3,
+      "wire_type": 2,
+      "nested": [
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 951161
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961541
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961542
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961543
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961544
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961545
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 961546
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 962061
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 23061201
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 2
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 23061202
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 2
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 23061203
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 2
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 265606500
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 117065
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 265606501
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 2
+            },
+            {
+              "field": 4,
+              "wire_type": 2,
+              "hex": "01010000000000000000"
+            }
+          ]
+        },
+        {
+          "field": 1,
+          "wire_type": 2,
+          "nested": [
+            {
+              "field": 1,
+              "wire_type": 0,
+              "varint": 265606502
+            },
+            {
+              "field": 2,
+              "wire_type": 0,
+              "varint": 1
+            },
+            {
+              "field": 3,
+              "wire_type": 0,
+              "varint": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
