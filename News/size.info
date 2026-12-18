@@ -1,1 +1,7 @@
 (1400 x 700 px — 2:1 ratio)
+
+News Tab (custom_news)      : 1400 x 700 (JPEG)  [2:1 ratio]
+               - Keep logos/text inside the center ~1400 x 850 safe zone
+                 (~10-15% margin) to avoid overlap with the top-right close (X)
+                 button and bottom "Don't show again today" bar.
+
