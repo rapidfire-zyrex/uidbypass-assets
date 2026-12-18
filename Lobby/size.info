@@ -1,1 +1,7 @@
 (1750 x 1070 px — ~1.635:1 ratio)
+
+
+  Lobby Splash (custom_banners): 1750 x 1070 (JPEG) [~1.635:1 ratio]
+               - Keep logos/text inside the center ~1400 x 850 safe zone
+                 (~10-15% margin) to avoid overlap with the top-right close (X)
+                 button and bottom "Don't show again today" bar.
