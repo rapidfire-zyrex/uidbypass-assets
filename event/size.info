@@ -1,0 +1,28 @@
+LOBBY EVENT
+--------------------------------------------------------------------------------
+  bg_url     : 1280 x 720 (JPEG)
+               - Free Fire stretches/envelopes the background and crops ~15%
+                 off the outer edges.
+               - Keep your main HUD border/frame inside the center ~900 x 506
+                 safe zone with a dark outer margin (#080412).
+               - Place any close (X) indicator inside the top-right safe area
+                 (around x=1070, y=142 on 1280x720) to match the clickable hitbox.
+
+  title_url  : 960 x 240 (Transparent PNG)
+               - Keep the actual logo/text inside ~640 x 175 centered/top
+                 with transparent padding so it sits cleanly above the timer.
+
+  left_url   : 480 x 560 (Transparent PNG)
+               - Keep the badge/art ~280 x 340 biased toward the outer-left
+                 edge so it never overlaps the center countdown or description.
+
+  right_url  : 480 x 560 (Transparent PNG)
+               - Keep the mascot/art ~300 x 380 biased toward the outer-right
+                 edge so it never overlaps the center countdown or description.
+
+CACHE NOTE
+--------------------------------------------------------------------------------
+  - Free Fire caches downloaded CDN images on disk by exact URL.
+  - Whenever you replace an image, use a new filename (e.g. bg_v3.jpg) or
+    append a query version (?v=2) so the game downloads the updated file.
+================================================================================
